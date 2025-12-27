@@ -11,7 +11,7 @@ jobs:
     steps:
       # Full semver - should use github-tags with docker versioning
       - uses: actions/checkout@v4.2.2
-      - uses: actions/setup-node@v4.1.0
+      - uses: actions/setup-node@v4.4.0
 
       # Major-only versions - should use github-tags with docker versioning
       - uses: actions/checkout@v4
