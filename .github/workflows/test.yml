@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # Full semver - should use github-tags with docker versioning
-      - uses: actions/checkout@v4.2.2
+      - uses: actions/checkout@v4.3.1
       - uses: actions/setup-node@v4.1.0
 
       # Major-only versions - should use github-tags with docker versioning
@@ -24,4 +24,4 @@ jobs:
       - uses: pypa/hatch@install
 
       # Pinned with digest + tag comment
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
